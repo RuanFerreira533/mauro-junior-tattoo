@@ -1,10 +1,10 @@
 import Image from "next/image";
 import { HubNav } from "./HubNav";
 
-// Foto da hero: para trocar, substitua public/hero/hero.jpg e refaça hero-mobile.jpg (recorte vertical, ~1560x2450).
-const HERO_PHOTO = "/hero/hero.jpg";
+// Foto da hero: para trocar, substitua public/hero/mauro.jpg e refaça mauro-mobile.jpg (recorte vertical, ~1560x2450).
+const HERO_PHOTO = "/hero/mauro.jpg";
 // Versão para celular: recorte vertical já ampliado, servido direto (sem o site reduzir e recomprimir).
-const HERO_PHOTO_MOBILE = "/hero/hero-mobile.jpg";
+const HERO_PHOTO_MOBILE = "/hero/mauro-mobile.jpg";
 
 const Arrow = ({ down = false }: { down?: boolean }) => (
   <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true" style={down ? { rotate: "90deg" } : undefined}>
