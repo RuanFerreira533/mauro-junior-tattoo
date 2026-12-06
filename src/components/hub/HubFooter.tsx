@@ -81,7 +81,6 @@ export function HubFooter() {
             <span className="sr-only"> (abre o Instagram em nova aba)</span>
           </a>
         </p>
-        <p>Protótipo · imagens e textos de exemplo</p>
       </div>
     </footer>
   );
