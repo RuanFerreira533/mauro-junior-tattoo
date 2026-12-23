@@ -76,7 +76,7 @@ export function HubFooter() {
         </p>
         <p>
           Site desenvolvido por{" "}
-          <a href="https://codingsys.vercel.app" target="_blank" rel="noopener noreferrer">
+          <a href="https://codingsys.com.br" target="_blank" rel="noopener noreferrer">
             CODING
             <span className="sr-only"> (abre o site da CODING em nova aba)</span>
           </a>
