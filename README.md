@@ -1,7 +1,16 @@
-# Mauro Junior · site de universos (protótipo)
+# Mauro Junior Tattoo
 
-Site experimental do tatuador Mauro Junior (@maurojr_tattoo, Santa Isabel-SP): o visitante escolhe um universo (estilo) e o site inteiro se transforma.
+Site do tatuador Mauro Junior, em Santa Isabel (SP). A pessoa escolhe um estilo de tatuagem, o visual do site muda junto, e o orçamento é pedido pelo WhatsApp.
 
-- Documentação: [`docs/`](docs/PROJECT_OVERVIEW.md). Protótipo: [`docs/PROTOTYPE.md`](docs/PROTOTYPE.md). Decisões: [`docs/DECISIONS.md`](docs/DECISIONS.md).
-- Rodar: `npm install` e `npm run dev`.
-- Imagens e textos são de exemplo.
+No ar: https://mauro-junior-tattoo.vercel.app
+
+Feito com Next.js, React e TypeScript.
+
+## Rodar no computador
+
+```bash
+npm install
+npm run dev
+```
+
+Abra http://localhost:3000. A documentação do projeto fica em [`docs/`](docs/PROJECT_OVERVIEW.md).
